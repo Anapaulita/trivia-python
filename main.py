@@ -16,7 +16,7 @@ def traduzir(texto):
     response = requests.get(url)
     data = response.json()
     
-    return data[0][0]
+    return data [0][0]
 
 def iniciar_quiz():
     pontuacao = 0
